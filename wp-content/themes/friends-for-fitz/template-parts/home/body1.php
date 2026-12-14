@@ -28,7 +28,7 @@
           'template-parts/arrow-button',
           null,
           array(
-            'text' => 'Friends for Fitz Fest 2026',
+            'text' => get_the_title(get_page_by_path('events')),
             'href' => '/events',
           )
         ); ?>

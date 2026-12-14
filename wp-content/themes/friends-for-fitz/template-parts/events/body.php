@@ -61,7 +61,7 @@
         <hr class="hr">
 
         <p class="text-medium mb-8">
-          Sponsors are essential to making Friends for Fitz Fest 2026 a success, and we invite local businesses and community members to join us in bringing this event to life. Your sponsorship helps cover event costs and maximizes our impact for families in need.
+          Sponsors are essential to making <?php the_title(); ?> a success, and we invite local businesses and community members to join us in bringing this event to life. Your sponsorship helps cover event costs and maximizes our impact for families in need.
         </p>
 
         <a href="/sponsor" class="button button-yellow">
