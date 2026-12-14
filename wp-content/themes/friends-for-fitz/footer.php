@@ -1,5 +1,4 @@
 <footer class="py-[80px] px-[20px] bg-yellow-lt">
-  <!-- deploy test -->
   <div class="container-inner">
     <div class="flex flex-col gap-[24px] mb-[48px] lg:flex-row lg:items-center lg:justify-between">
       <a href="/" class="flex gap-[10px] items-center">
